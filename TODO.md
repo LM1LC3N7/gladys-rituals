@@ -133,3 +133,4 @@ PythonRitualsGenie`, no key, no client id, no signature. This integration
   its read back within the 3.5 s ack budget.
 - **Not in the manifest**: `keywords`, `countries` (need a newer
   `gladys_version`); categories `appliances`.
+- Logo (2026-12-09): official, inline SVG of the header of rituals.com (white, dark card); website terms (3.7) only a general no-copy clause on the site content, no brand rules; owner Rituals Cosmetics B.V. read in the footer.

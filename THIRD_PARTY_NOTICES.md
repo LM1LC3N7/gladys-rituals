@@ -69,3 +69,5 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+Rituals and its logo are trademarks of Rituals Cosmetics B.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Rituals Cosmetics B.V.

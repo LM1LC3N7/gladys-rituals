@@ -19,7 +19,7 @@ e-mail and the password of the user's Rituals account.
 of the Home Assistant Rituals integration), tested against a simulated cloud.
 It presents itself with its own name, never as the Rituals app.
 
-Unofficial integration, not affiliated with Rituals.
+Rituals and its logo are trademarks of Rituals Cosmetics B.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Rituals Cosmetics B.V.
 
 - User documentation: [English](docs/en.md), [français](docs/fr.md).
 - Status, decisions and next steps: [TODO.md](TODO.md).

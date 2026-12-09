@@ -144,3 +144,5 @@ fichier est illisible, il n’est pas écrasé.
 - **Un diffuseur manque** : il doit être sur le compte et avoir un
   identifiant valide ; les journaux (`docker logs`) signalent ceux qui sont
   écartés.
+
+Rituals et son logo sont des marques de Rituals Cosmetics B.V. Cette intégration est non officielle, sans lien avec Rituals Cosmetics B.V. ni approuvée par Rituals Cosmetics B.V.

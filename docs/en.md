@@ -131,3 +131,5 @@ written over.
 - **"paused"**: Rituals asked to wait; the integration resumes by itself.
 - **A diffuser is missing**: it must be on the account and have a valid
   identifier; the logs (`docker logs`) say when one is left out.
+
+Rituals and its logo are trademarks of Rituals Cosmetics B.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Rituals Cosmetics B.V.
